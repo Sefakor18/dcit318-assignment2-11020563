@@ -1,0 +1,14 @@
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\bin\Debug\net8.0\Inheritanceoverriding.exe
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\bin\Debug\net8.0\Inheritanceoverriding.deps.json
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\bin\Debug\net8.0\Inheritanceoverriding.runtimeconfig.json
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\bin\Debug\net8.0\Inheritanceoverriding.dll
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\bin\Debug\net8.0\Inheritanceoverriding.pdb
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\Inheritanceoverriding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\Inheritanceoverriding.AssemblyInfoInputs.cache
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\Inheritanceoverriding.AssemblyInfo.cs
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\Inheritanceoverriding.csproj.CoreCompileInputs.cache
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\Inheritanceoverriding.dll
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\refint\Inheritanceoverriding.dll
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\Inheritanceoverriding.pdb
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\Inheritanceoverriding.genruntimeconfig.cache
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Inheritanceoverriding\obj\Debug\net8.0\ref\Inheritanceoverriding.dll

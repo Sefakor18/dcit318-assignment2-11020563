@@ -1,0 +1,14 @@
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\bin\Debug\net8.0\Abstractclasses.exe
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\bin\Debug\net8.0\Abstractclasses.deps.json
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\bin\Debug\net8.0\Abstractclasses.runtimeconfig.json
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\bin\Debug\net8.0\Abstractclasses.dll
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\bin\Debug\net8.0\Abstractclasses.pdb
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\Abstractclasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\Abstractclasses.AssemblyInfoInputs.cache
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\Abstractclasses.AssemblyInfo.cs
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\Abstractclasses.csproj.CoreCompileInputs.cache
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\Abstractclasses.dll
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\refint\Abstractclasses.dll
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\Abstractclasses.pdb
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\Abstractclasses.genruntimeconfig.cache
+C:\Users\sefak\Downloads\dcit318-assignment2-11020563\Abstractclasses\obj\Debug\net8.0\ref\Abstractclasses.dll
